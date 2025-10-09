@@ -1,196 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexus Esports - Sign Up</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <meta name="description" content="signup page">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./assets/styles.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'neon-blue': '#00f3ff',
-                        'neon-purple': '#b967ff',
-                        'dark-bg': '#0a0a16',
-                        'card-bg': '#13132b',
-                    },
-                    fontFamily: {
-                        'orbitron': ['Orbitron', 'sans-serif'],
-                        'inter': ['Inter', 'sans-serif'],
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'float': 'float 6s ease-in-out infinite',
-                        'glow': 'glow 2s ease-in-out infinite alternate',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-10px)' },
-                        },
-                        glow: {
-                            'from': { boxShadow: '0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 15px #00f3ff' },
-                            'to': { boxShadow: '0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff' },
-                        }
-                    }
-                }
-            }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Esports - Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="signup page">
+  <!-- Local Font Awesome -->
+  <link rel="stylesheet" href="./assets/fontawesome/css/fontawesome.css" />
+  <link rel="stylesheet" href="./assets/fontawesome/css/brands.css" />
+  <link rel="stylesheet" href="./assets/fontawesome/css/solid.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'neon-blue': '#00f3ff',
+            'neon-purple': '#b967ff',
+            'dark-bg': '#0a0a16',
+            'card-bg': '#13132b',
+          },
+          fontFamily: {
+            'orbitron': ['Orbitron', 'sans-serif'],
+            'inter': ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'glow': 'glow 2s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+            glow: { 'from': { boxShadow: '0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 15px #00f3ff' }, 'to': { boxShadow: '0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff' } }
+          }
         }
-    </script>
+      }
+    }
+  </script>
 </head>
 <body class="font-inter bg-dark-bg text-gray-300">
 
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
-        <div class="container mx-auto px-6 flex justify-between items-center">
-            <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
-            <div class="hidden md:flex space-x-8">
-                <a href="./Home.html" class="nav-link">Home</a>
-                <a href="./Features.html" class="nav-link">Features</a>
-                <a href="./Games.html" class="nav-link">Games</a>
-                <a href="./Teams.html" class="nav-link">Teams</a>
-                <a href="./Tournaments.html" class="nav-link">Tournaments</a>
-                <a href="./Contact.html" class="nav-link">Contact</a>
-            </div>
-            <div class="flex items-center space-x-4">
-                <a href="./SignIn.html">
-                    <button class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
-                </a>
-                <a href="./SignUp.html">
-                    <button class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
-                </a>
-                <button class="md:hidden text-xl mobile-menu-button">
-                    <i class="fas fa-bars"><span class="sr-only">Toggle Mobile Menu</span></i>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu hidden">
-        <button class="mobile-menu-close">
-            <i class="fas fa-times"><span class="sr-only">close</span>
+  <!-- Navigation -->
+  <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
+      <div class="hidden md:flex space-x-8">
+        <a href="./Home.html" class="nav-link">Home</a>
+        <a href="./Features.html" class="nav-link">Features</a>
+        <a href="./Games.html" class="nav-link">Games</a>
+        <a href="./Teams.html" class="nav-link">Teams</a>
+        <a href="./Tournaments.html" class="nav-link">Tournaments</a>
+        <a href="./Contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="./SignUp.html">
+          <button class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+        </a>
+        <button class="md:hidden text-2xl mobile-menu-button">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          <span class="sr-only">Open mobile menu</span>
         </button>
-        <div class="mt-8 flex flex-col space-y-4">
-            <a href="./Home.html" class="nav-link">Home</a>
-            <a href="./Features.html" class="nav-link">Features</a>
-            <a href="./Games.html" class="nav-link">Games</a>
-            <a href="./Teams.html" class="nav-link">Teams</a>
-            <a href="./Tournaments.html" class="nav-link">Tournaments</a>
-            <a href="./Contact.html" class="nav-link">Contact</a>
-            <a href="./SignIn.html">
-                <button class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
-            </a>
-            <a href="./SignUp.html">
-                <button class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
-            </a>
-        </div>
+      </div>
     </div>
+  </nav>
 
-    <!-- Sign Up Section -->
-    <section id="signup" class="py-16 pt-32">
-        <div class="container mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4">SIGN UP FORM</h2>
-            <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">Complete form example for user registration.</p>
-            
-            <div class="max-w-2xl mx-auto bg-card-bg p-8 rounded-xl border border-gray-800 card-hover">
-                <form class="space-y-6" aria-label="Sign Up Form">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div>
-                            <label for="firstName" class="block mb-2">First Name</label>
-                            <input id="firstName" type="text" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="John" required>
-                        </div>
-                        <div>
-                            <label for="lastName" class="block mb-2">Last Name</label>
-                            <input id="lastName" type="text" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="Doe" required>
-                        </div>
-                    </div>
-                    
-                    <div>
-                        <label for="email" class="block mb-2">Email Address</label>
-                        <input id="email" type="email" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="your.email@example.com" required>
-                    </div>
-                    
-                    <div>
-                        <label for="username" class="block mb-2">Username</label>
-                        <input id="username" type="text" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="gamer123" required>
-                    </div>
-                    
-                    <div>
-                        <label for="password" class="block mb-2">Password</label>
-                        <input id="password" type="password" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="••••••••" required>
-                    </div>
-                    
-                    <div>
-                        <label for="confirmPassword" class="block mb-2">Confirm Password</label>
-                        <input id="confirmPassword" type="password" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="••••••••" required>
-                    </div>
-                    
-                    <div>
-                        <label for="favoriteGame" class="block mb-2">Favorite Game</label>
-                        <select id="favoriteGame" class="w-full px-4 py-3 rounded-lg input-field text-white select-arrow" required>
-                            <option value="">Select a game</option>
-                            <option>Valorant</option>
-                            <option>League of Legends</option>
-                            <option>Counter-Strike 2</option>
-                            <option>Fortnite</option>
-                            <option>Overwatch 2</option>
-                        </select>
-                    </div>
-                    
-                    <div class="flex items-center">
-                        <input id="terms" type="checkbox" class="h-4 w-4 rounded text-neon-blue focus:ring-neon-blue" required>
-                        <label for="terms" class="ml-2">I agree to the <a href="#" class="text-neon-blue hover:underline">Terms and Conditions</a></label>
-                    </div>
-                    
-                    <button type="submit" class="w-full px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold text-lg">Create Account</button>
-                    
-                    <div class="text-center text-gray-400">
-                        <p>Or sign up with</p>
-                        <div class="flex justify-center space-x-4 mt-4">
-                            <button class="p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-all duration-300">
-                                <i class="fab fa-google text-xl">Google icon</i>
-                            </button>
-                            <button class="p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-all duration-300">
-                                <i class="fab fa-discord text-xl">Discord icon</i>
-                            </button>
-                            <button class="p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-all duration-300">
-                                <i class="fab fa-twitch text-xl">Twitch icon</i>
-                            </button>
-                        </div>
-                    </div>
-                </form>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu hidden fixed inset-0 bg-dark-bg/95 flex flex-col items-center justify-center space-y-6 z-40">
+    <button class="mobile-menu-close absolute top-6 right-6 text-3xl">
+      <i class="fa-solid fa-times" aria-hidden="true"></i>
+      <span class="sr-only">Close menu</span>
+    </button>
+    <a href="./Home.html" class="nav-link text-xl">Home</a>
+    <a href="./Features.html" class="nav-link text-xl">Features</a>
+    <a href="./Games.html" class="nav-link text-xl">Games</a>
+    <a href="./Teams.html" class="nav-link text-xl">Teams</a>
+    <a href="./Tournaments.html" class="nav-link text-xl">Tournaments</a>
+    <a href="./Contact.html" class="nav-link text-xl">Contact</a>
+    <a href="./SignUp.html">
+      <button class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+    </a>
+  </div>
+
+  <!-- Sign Up Section -->
+  <section id="signup" class="py-16 pt-32">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4">SIGN UP FORM</h2>
+      <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">Complete form example for user registration.</p>
+
+      <div class="max-w-2xl mx-auto bg-card-bg p-8 rounded-xl border border-gray-800 card-hover">
+        <form class="space-y-6" aria-label="Sign Up Form">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label for="firstName" class="block mb-2">First Name</label>
+              <input id="firstName" type="text" class="w-full px-4 py-3 rounded-lg input-field text-white bg-dark-bg" placeholder="John" required>
             </div>
+            <div>
+              <label for="lastName" class="block mb-2">Last Name</label>
+              <input id="lastName" type="text" class="w-full px-4 py-3 rounded-lg input-field text-white bg-dark-bg" placeholder="Doe" required>
+            </div>
+          </div>
+          <div>
+            <label for="email" class="block mb-2">Email Address</label>
+            <input id="email" type="email" class="w-full px-4 py-3 rounded-lg input-field text-white bg-dark-bg" placeholder="your.email@example.com" required>
+          </div>
+          <div>
+            <label for="username" class="block mb-2">Username</label>
+            <input id="username" type="text" class="w-full px-4 py-3 rounded-lg input-field text-white bg-dark-bg" placeholder="gamer123" required>
+          </div>
+          <div>
+            <label for="password" class="block mb-2">Password</label>
+            <input id="password" type="password" class="w-full px-4 py-3 rounded-lg input-field text-white bg-dark-bg" placeholder="••••••••" required>
+          </div>
+          <div>
+            <label for="confirmPassword" class="block mb-2">Confirm Password</label>
+            <input id="confirmPassword" type="password" class="w-full px-4 py-3 rounded-lg input-field text-white bg-dark-bg" placeholder="••••••••" required>
+          </div>
+          <div>
+            <label for="favoriteGame" class="block mb-2">Favorite Game</label>
+            <select id="favoriteGame" class="w-full px-4 py-3 rounded-lg input-field text-white select-arrow bg-dark-bg" required>
+              <option value="">Select a game</option>
+              <option>Valorant</option>
+              <option>League of Legends</option>
+              <option>Counter-Strike 2</option>
+              <option>Fortnite</option>
+              <option>Overwatch 2</option>
+            </select>
+          </div>
+          <div class="flex items-center">
+            <input id="terms" type="checkbox" class="h-4 w-4 rounded text-neon-blue focus:ring-neon-blue" required>
+            <label for="terms" class="ml-2">I agree to the <a href="#" class="text-neon-blue hover:underline">Terms and Conditions</a></label>
+          </div>
+          <button type="submit" class="w-full px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold text-lg">Create Account</button>
+
+          <div class="text-center text-gray-400">
+            <p>Or sign up with</p>
+            <div class="flex justify-center space-x-4 mt-4">
+              <button class="p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-all duration-300"><i class="fab fa-google text-xl"></i><span class="sr-only">google</span></button>
+              <button class="p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-all duration-300"><i class="fab fa-discord text-xl"></i><span class="sr-only">discord</span></button>
+              <button class="p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-all duration-300"><i class="fab fa-twitch text-xl"></i><span class="sr-only">twitch</span></button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 bg-card-bg border-t border-gray-800">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
+          <p class="text-gray-400 mt-2">The future of competitive gaming</p>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-12 bg-card-bg border-t border-gray-800">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
-                    <p class="text-gray-400 mt-2">The future of competitive gaming</p>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitter"><i class="fab fa-twitter text-xl"></i><span class="sr-only">twitter</span></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Discord"><i class="fab fa-discord text-xl"></i><span class="sr-only">discord</span></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Instagram"><i class="fab fa-instagram text-xl"></i><span class="sr-only">Instagram</span></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitch"><i class="fab fa-twitch text-xl"></i><span class="sr-only">twitch</span></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="YouTube"><i class="fab fa-youtube text-xl"></i><span class="sr-only">youtube</span></a>
-                </div>
-            </div>
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2023 Nexus Esports. All rights reserved.</p>
-            </div>
+        <div class="flex space-x-6">
+           <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitter"><i class="fab fa-twitter text-xl"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Discord"><i class="fab fa-discord text-xl"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Instagram"><i class="fab fa-instagram text-xl"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitch"><i class="fab fa-twitch text-xl"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="YouTube"><i class="fab fa-youtube text-xl"></i></a>
         </div>
-    </footer>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2023 Nexus Esports. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
 
-    <script src="./assets/script.js"></script>
+  <script src="./assets/script.js"></script>
 </body>
 </html>
