@@ -1,162 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexus Esports - The Ultimate Gaming Experience</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <meta name="description" content="features page">
-    <link href="./assets/FontAwsomeMain.css" />
-    <!-- <link href="./assets/FontAwsomeMain.css"/> -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./assets/styles.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'neon-blue': '#00f3ff',
-                        'neon-purple': '#b967ff',
-                        'dark-bg': '#0a0a16',
-                        'card-bg': '#13132b',
-                    },
-                    fontFamily: {
-                        'orbitron': ['Orbitron', 'sans-serif'],
-                        'inter': ['Inter', 'sans-serif'],
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'float': 'float 6s ease-in-out infinite',
-                        'glow': 'glow 2s ease-in-out infinite alternate',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-10px)' },
-                        },
-                        glow: {
-                            'from': { boxShadow: '0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 15px #00f3ff' },
-                            'to': { boxShadow: '0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexus Esports - The Ultimate Gaming Experience. Compete, connect, and play in the world's fastest growing esports platform." />
+  <meta http-equiv="x-dns-prefetch-control" content="on" />
+  <title>Nexus Esports - The Ultimate Gaming Experience</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="./assets/fontawesome/css/fontawesome.css" />
+  <link rel="stylesheet" href="./assets/fontawesome/css/brands.css" />
+  <link rel="stylesheet" href="./assets/fontawesome/css/solid.css" />
+
+  <link rel="stylesheet" href="./assets/styles.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'neon-blue': '#00f3ff',
+            'neon-purple': '#b967ff',
+            'dark-bg': '#0a0a16',
+            'card-bg': '#13132b',
+          },
+          fontFamily: {
+            orbitron: ['Orbitron', 'sans-serif'],
+            inter: ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            float: 'float 6s ease-in-out infinite',
+            glow: 'glow 2s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            glow: {
+              from: { boxShadow: '0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 15px #00f3ff' },
+              to: { boxShadow: '0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style> 
+    .fa, .fas, .fab {
+      display: inline-block;
+      line-height: 1;
+      vertical-align: middle;
+    }
+    .icon {
+      font-size: 1.25rem;
+    }
+  </style>
 </head>
-<body class="font-inter">
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
-        <div class="container mx-auto px-6 flex justify-between items-center">
-            <div class="flex items-center">
-                <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
-            </div>
-            <div class="hidden md:flex space-x-8">
-                <a href="./Home.html" class="nav-link">Home</a>
-                <a href="./Features.html" class="nav-link">Features</a>
-                <a href="./Games.html" class="nav-link">Games</a>
-                <a href="./Teams.html" class="nav-link">Teams</a>
-                <a href="./Tournaments.html" class="nav-link">Tournaments</a>
-                <a href="./Contact.html" class="nav-link">Contact</a>
-            </div>
-            <div class="flex items-center space-x-4">
-                
-            <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300 inline-block text-center" role="button">
-                Login
-            </a>
 
-            
-            <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold inline-block text-center" role="button">
-                Sign Up
-            </a>
+<body class="font-inter bg-dark-bg text-white">
+  <!-- Navigation -->
+  <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
 
+      <!-- Desktop menu -->
+      <div class="hidden md:flex space-x-8">
+        <a href="./Home.html" class="nav-link">Home</a>
+        <a href="./Features.html" class="nav-link">Features</a>
+        <a href="./Games.html" class="nav-link">Games</a>
+        <a href="./Teams.html" class="nav-link">Teams</a>
+        <a href="./Tournaments.html" class="nav-link">Tournaments</a>
+        <a href="./Contact.html" class="nav-link">Contact</a>
+      </div>
 
-            <button class="md:hidden text-xl mobile-menu-button">
-                <i class="fas fa-bars"><span class="sr-only">Toggle Mobile Menu</span></i>
-            </button>
-            </div>
-        </div>
-    </nav>
+      <div class="flex items-center space-x-4">
+        <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300 text-center">Login</a>
+        <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold text-center">Sign Up</a>
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu hidden">
-        <button class="md:hidden text-xl mobile-menu-button" aria-label="Open menu">
-            <i class="fas fa-times"><span class="sr-only">close</span>
+        <!-- Mobile menu toggle -->
+        <button class="md:hidden text-xl mobile-menu-button" aria-label="Toggle Menu">
+          <i class="fas fa-bars icon"></i>
         </button>
-                <a href="./Home.html" class="nav-link">Home</a>
-                <a href="./Features.html" class="nav-link">Features</a>
-                <a href="./Games.html" class="nav-link">Games</a>
-                <a href="./Teams.html" class="nav-link">Teams</a>
-                <a href="./Tournaments.html" class="nav-link">Tournaments</a>
-                <a href="./Contact.html" class="nav-link">Contact</a>
-        <div class="mt-8 flex flex-col space-y-4">
-            <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">
-                Login
-            </a>
-         
-            <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">
-                Sign Up
-            </a>
-                
-        </div>
+      </div>
     </div>
+  </nav>
 
-    <section id="features" class="py-16 bg-card-bg/30 pt-32">
-        <div class="container mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">WHY CHOOSE NEXUS</h2>
-            <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">We provide the ultimate platform for gamers to compete, connect, and grow in the esports ecosystem.</p>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
-                    <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
-                        <i class="fas fa-trophy text-2xl text-dark-bg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-2">Competitive Tournaments</h3>
-                    <p class="text-gray-400">Join daily tournaments with cash prizes and climb the global leaderboards to prove your skills.</p>
-                </div>
-                
-                <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
-                    <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
-                        <i class="fas fa-users text-2xl text-dark-bg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-2">Team Building</h3>
-                    <p class="text-gray-400">Find teammates, create squads, and compete together in team-based competitions.</p>
-                </div>
-                
-                <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
-                    <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
-                        <i class="fas fa-broadcast-tower text-2xl text-dark-bg"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-2">Live Streaming</h3>
-                    <p class="text-gray-400">Stream your gameplay directly to your fans and monetize your content with our integrated platform.</p>
-                </div>
-            </div>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu hidden bg-dark-bg/90 backdrop-blur-md p-6 space-y-4 text-center">
+    <button class="md:hidden text-xl mobile-menu-button" aria-label="Close menu">
+      <i class="fas fa-times icon"></i>
+    </button>
+
+    <div class="flex flex-col space-y-4 mt-6">
+      <a href="./Home.html" class="nav-link">Home</a>
+      <a href="./Features.html" class="nav-link">Features</a>
+      <a href="./Games.html" class="nav-link">Games</a>
+      <a href="./Teams.html" class="nav-link">Teams</a>
+      <a href="./Tournaments.html" class="nav-link">Tournaments</a>
+      <a href="./Contact.html" class="nav-link">Contact</a>
+      <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
+      <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <section id="features" class="py-16 bg-card-bg/30 pt-32">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">WHY CHOOSE NEXUS</h2>
+      <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">
+        We provide the ultimate platform for gamers to compete, connect, and grow in the esports ecosystem.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
+          <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
+            <i class="fas fa-trophy text-2xl text-dark-bg icon"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Competitive Tournaments</h3>
+          <p class="text-gray-400">Join daily tournaments with cash prizes and climb the global leaderboards to prove your skills.</p>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="py-12 bg-card-bg border-t border-gray-800">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
-                    <p class="text-gray-400 mt-2">The future of competitive gaming</p>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitter"><i class="fab fa-twitter text-xl"><span class="sr-only">twitter</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Discord"><i class="fab fa-discord text-xl"><span class="sr-only">discord</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Instagram"><i class="fab fa-instagram text-xl"><span class="sr-only">Instagram</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitch"><i class="fab fa-twitch text-xl"><span class="sr-only">twitch</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="YouTube"><i class="fab fa-youtube text-xl"><span class="sr-only">youtube</span></i></a>
-                </div>
-            </div>
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2023 Nexus Esports. All rights reserved.</p>
-            </div>
+        <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
+          <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
+            <i class="fas fa-users text-2xl text-dark-bg icon"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Team Building</h3>
+          <p class="text-gray-400">Find teammates, create squads, and compete together in team-based competitions.</p>
         </div>
-    </footer>
 
-    <script src="./assets/script.js"></script>
+        <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
+          <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
+            <i class="fas fa-broadcast-tower text-2xl text-dark-bg icon"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Live Streaming</h3>
+          <p class="text-gray-400">Stream your gameplay directly to your fans and monetize your content with our integrated platform.</p>
+        </div>
+
+        <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
+          <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
+            <i class="fas fa-trophy text-2xl text-dark-bg icon"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Competitive Tournaments</h3>
+          <p class="text-gray-400">Join daily tournaments with cash prizes and climb the global leaderboards to prove your skills.</p>
+        </div>
+
+        <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
+          <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
+            <i class="fas fa-users text-2xl text-dark-bg icon"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Team Building</h3>
+          <p class="text-gray-400">Find teammates, create squads, and compete together in team-based competitions.</p>
+        </div>
+
+        <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800">
+          <div class="w-14 h-14 rounded-lg bg-gradient-to-r from-neon-blue to-neon-purple flex items-center justify-center mb-4">
+            <i class="fas fa-broadcast-tower text-2xl text-dark-bg icon"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Live Streaming</h3>
+          <p class="text-gray-400">Stream your gameplay directly to your fans and monetize your content with our integrated platform.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 bg-card-bg border-t border-gray-800">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0 text-center md:text-left">
+          <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
+          <p class="text-gray-400 mt-2">The future of competitive gaming</p>
+        </div>
+
+        <div class="flex space-x-6">
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitter"><i class="fab fa-twitter text-xl icon"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Discord"><i class="fab fa-discord text-xl icon"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Instagram"><i class="fab fa-instagram text-xl icon"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitch"><i class="fab fa-twitch text-xl icon"></i></a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="YouTube"><i class="fab fa-youtube text-xl icon"></i></a>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2025 Nexus Esports. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/script.js"></script>
 </body>
 </html>

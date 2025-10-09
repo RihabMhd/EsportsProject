@@ -1,183 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexus Esports - The Ultimate Gaming Experience</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <meta name="description" content="games page">
-    <link href="./assets/FontAwsomeMain.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./assets/styles.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'neon-blue': '#00f3ff',
-                        'neon-purple': '#b967ff',
-                        'dark-bg': '#0a0a16',
-                        'card-bg': '#13132b',
-                    },
-                    fontFamily: {
-                        'orbitron': ['Orbitron', 'sans-serif'],
-                        'inter': ['Inter', 'sans-serif'],
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'float': 'float 6s ease-in-out infinite',
-                        'glow': 'glow 2s ease-in-out infinite alternate',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-10px)' },
-                        },
-                        glow: {
-                            'from': { boxShadow: '0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 15px #00f3ff' },
-                            'to': { boxShadow: '0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-</head>
-<body class="font-inter">
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
-        <div class="container mx-auto px-6 flex justify-between items-center">
-            <div class="flex items-center">
-                <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
-            </div>
-            <div class="hidden md:flex space-x-8">
-                <a href="./Home.html" class="nav-link">Home</a>
-                <a href="./Features.html" class="nav-link">Features</a>
-                <a href="./Games.html" class="nav-link">Games</a>
-                <a href="./Teams.html" class="nav-link">Teams</a>
-                <a href="./Tournaments.html" class="nav-link">Tournaments</a>
-                <a href="./Contact.html" class="nav-link">Contact</a>
-            </div>
-            <div class="flex items-center space-x-4">
-                <a href="./SignIn.html">
-                    <button aria-label="Login" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">
-                        Login
-                    </button>
-                </a>
-                <a href="./SignUp.html">
-                    <button aria-label="Sign Up" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">
-                        Sign Up
-                    </button>
-                </a>
-                <button aria-label="Open mobile menu" class="md:hidden text-xl mobile-menu-button">
-                    <i class="fas fa-bars"><span class="sr-only">Toggle Mobile Menu</span></i>
-                </button>
-            </div>
-        </div>
-    </nav>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Games page - Nexus Esports">
+  <title>Nexus Esports - The Ultimate Gaming Experience</title>
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu hidden">
-        <button aria-label="Close mobile menu" class="mobile-menu-close">
-            <i class="fas fa-times"><span class="sr-only">close</span>
-        </button>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="./assets/fontawesome/css/fontawesome.css" />
+  <link rel="stylesheet" href="./assets/fontawesome/css/brands.css" />
+  <link rel="stylesheet" href="./assets/fontawesome/css/solid.css" />
+
+  <link rel="stylesheet" href="./assets/styles.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'neon-blue': '#00f3ff',
+            'neon-purple': '#b967ff',
+            'dark-bg': '#0a0a16',
+            'card-bg': '#13132b',
+          },
+          fontFamily: {
+            'orbitron': ['Orbitron', 'sans-serif'],
+            'inter': ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'glow': 'glow 2s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            glow: {
+              'from': { boxShadow: '0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 15px #00f3ff' },
+              'to': { boxShadow: '0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .fa, .fas, .far, .fab, .fal {
+      display: inline-block;
+      line-height: 1;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+
+<body class="font-inter bg-dark-bg text-white">
+  <!-- Navigation -->
+  <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
+
+      <div class="hidden md:flex space-x-8">
         <a href="./Home.html" class="nav-link">Home</a>
         <a href="./Features.html" class="nav-link">Features</a>
         <a href="./Games.html" class="nav-link">Games</a>
         <a href="./Teams.html" class="nav-link">Teams</a>
         <a href="./Tournaments.html" class="nav-link">Tournaments</a>
         <a href="./Contact.html" class="nav-link">Contact</a>
-        <div class="mt-8 flex flex-col space-y-4">
-            <a href="./SignIn.html">
-                <button aria-label="Login" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">
-                    Login
-                </button>
-            </a>
-            <a href="./SignUp.html">
-                <button aria-label="Sign Up" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">
-                    Sign Up
-                </button>
-            </a>
-        </div>
+      </div>
+
+      <div class="flex items-center space-x-4">
+        <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
+        <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</a>
+
+        <button aria-label="Open mobile menu" class="md:hidden text-2xl mobile-menu-button">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </div>
+  </nav>
 
-    <!-- Games Section -->
-    <section id="games" class="py-16 pt-32">
-        <div class="container mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">POPULAR GAMES</h2>
-            <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">Compete in your favorite games across multiple genres and platforms.</p>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Valorant -->
-                <div class="game-card h-80 rounded-xl overflow-hidden relative">
-                    <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
-                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
-                        <h3 class="text-2xl font-bold mb-2">Valorant</h3>
-                        <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
-                        <button aria-label="Join Valorant Tournament" class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
-                            Join Tournament
-                        </button>
-                    </div>
-                </div>
-                <!-- League of Legends -->
-                <div class="game-card h-80 rounded-xl overflow-hidden relative">
-                    <img src="./assets/images/gaming.jpg" alt="League of Legends" class="w-full h-full object-cover">
-                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
-                        <h3 class="text-2xl font-bold mb-2">League of Legends</h3>
-                        <p class="text-gray-300 mb-4">MOBA by Riot Games</p>
-                        <button aria-label="Join League of Legends Tournament" class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
-                            Join Tournament
-                        </button>
-                    </div>
-                </div>
-                <!-- CS:GO -->
-                <div class="game-card h-80 rounded-xl overflow-hidden relative">
-                    <img src="./assets/images/games.jpg" alt="CS:GO" class="w-full h-full object-cover">
-                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
-                        <h3 class="text-2xl font-bold mb-2">Counter-Strike 2</h3>
-                        <p class="text-gray-300 mb-4">Tactical FPS by Valve</p>
-                        <button aria-label="Join Counter-Strike 2 Tournament" class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
-                            Join Tournament
-                        </button>
-                    </div>
-                </div>
-                <!-- Fortnite -->
-                <div class="game-card h-80 rounded-xl overflow-hidden relative">
-                    <img src="./assets/images/tablet.jpg" alt="Fortnite" class="w-full h-full object-cover">
-                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
-                        <h3 class="text-2xl font-bold mb-2">Fortnite</h3>
-                        <p class="text-gray-300 mb-4">Battle Royale by Epic Games</p>
-                        <button aria-label="Join Fortnite Tournament" class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
-                            Join Tournament
-                        </button>
-                    </div>
-                </div>
-            </div>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu hidden bg-dark-bg/95 fixed top-0 left-0 w-full h-full flex flex-col items-center justify-center space-y-6 z-40">
+    <button aria-label="Close mobile menu" class="mobile-menu-close text-3xl absolute top-6 right-6">
+      <i class="fa-solid fa-times"></i>
+    </button>
+    <a href="./Home.html" class="nav-link text-xl">Home</a>
+    <a href="./Features.html" class="nav-link text-xl">Features</a>
+    <a href="./Games.html" class="nav-link text-xl">Games</a>
+    <a href="./Teams.html" class="nav-link text-xl">Teams</a>
+    <a href="./Tournaments.html" class="nav-link text-xl">Tournaments</a>
+    <a href="./Contact.html" class="nav-link text-xl">Contact</a>
+
+    <div class="mt-8 flex flex-col space-y-4">
+      <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
+      <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Games Section -->
+  <section id="games" class="py-16 pt-32">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">POPULAR GAMES</h2>
+      <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">
+        Compete in your favorite games across multiple genres and platforms.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="game-card h-80 rounded-xl overflow-hidden relative">
+          <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 left-0 p-6 w-full bg-gradient-to-t from-black/80 to-transparent">
+            <h3 class="text-2xl font-bold mb-2">Valorant</h3>
+            <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
+            <button class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
+              Join Tournament
+            </button>
+          </div>
+
+          <div class="game-card h-80 rounded-xl overflow-hidden relative">
+          <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 left-0 p-6 w-full bg-gradient-to-t from-black/80 to-transparent">
+            <h3 class="text-2xl font-bold mb-2">Valorant</h3>
+            <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
+            <button class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
+              Join Tournament
+            </button>
+          </div>
+
+          <div class="game-card h-80 rounded-xl overflow-hidden relative">
+          <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 left-0 p-6 w-full bg-gradient-to-t from-black/80 to-transparent">
+            <h3 class="text-2xl font-bold mb-2">Valorant</h3>
+            <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
+            <button class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
+              Join Tournament
+            </button>
+          </div>
+
+          <div class="game-card h-80 rounded-xl overflow-hidden relative">
+          <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 left-0 p-6 w-full bg-gradient-to-t from-black/80 to-transparent">
+            <h3 class="text-2xl font-bold mb-2">Valorant</h3>
+            <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
+            <button class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
+              Join Tournament
+            </button>
+          </div>
+
+          <div class="game-card h-80 rounded-xl overflow-hidden relative">
+          <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 left-0 p-6 w-full bg-gradient-to-t from-black/80 to-transparent">
+            <h3 class="text-2xl font-bold mb-2">Valorant</h3>
+            <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
+            <button class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
+              Join Tournament
+            </button>
+          </div>
+
+          <div class="game-card h-80 rounded-xl overflow-hidden relative">
+          <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 left-0 p-6 w-full bg-gradient-to-t from-black/80 to-transparent">
+            <h3 class="text-2xl font-bold mb-2">Valorant</h3>
+            <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
+            <button class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
+              Join Tournament
+            </button>
+          </div>
+
+          <div class="game-card h-80 rounded-xl overflow-hidden relative">
+          <img src="./assets/images/hero.jpg" alt="Valorant" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 left-0 p-6 w-full bg-gradient-to-t from-black/80 to-transparent">
+            <h3 class="text-2xl font-bold mb-2">Valorant</h3>
+            <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
+            <button class="px-6 py-3 rounded-lg bg-neon-blue text-dark-bg font-bold w-full">
+              Join Tournament
+            </button>
+          </div>
         </div>
-    </section>
+        
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer class="py-12 bg-card-bg border-t border-gray-800">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
-                    <p class="text-gray-400 mt-2">The future of competitive gaming</p>
-                </div>
-                <div class="flex space-x-6">
-                     <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitter"><i class="fab fa-twitter text-xl"><span class="sr-only">twitter</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Discord"><i class="fab fa-discord text-xl"><span class="sr-only">discord</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Instagram"><i class="fab fa-instagram text-xl"><span class="sr-only">Instagram</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitch"><i class="fab fa-twitch text-xl"><span class="sr-only">twitch</span></i></a>
-                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="YouTube"><i class="fab fa-youtube text-xl"><span class="sr-only">youtube</span></i></a>
-                </div>
-            </div>
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2023 Nexus Esports. All rights reserved.</p>
-            </div>
+  <!-- Footer -->
+  <footer class="py-12 bg-card-bg border-t border-gray-800">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
+          <p class="text-gray-400 mt-2">The future of competitive gaming</p>
         </div>
-    </footer>
+        <div class="flex space-x-6">
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitter">
+            <i class="fab fa-twitter text-xl"></i>
+          </a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Discord">
+            <i class="fab fa-discord text-xl"></i>
+          </a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Instagram">
+            <i class="fab fa-instagram text-xl"></i>
+          </a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitch">
+            <i class="fab fa-twitch text-xl"></i>
+          </a>
+          <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="YouTube">
+            <i class="fab fa-youtube text-xl"></i>
+          </a>
+        </div>
+      </div>
 
-    <script src="./assets/script.js"></script>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2023 Nexus Esports. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/script.js"></script>
 </body>
 </html>
