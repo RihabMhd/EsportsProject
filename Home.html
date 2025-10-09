@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Esports - The Ultimate Gaming Experience. Compete, connect, and play in the world's fastest growing esports platform.">
+  <meta http-equiv="x-dns-prefetch-control" content="on">
+  <title>Nexus Esports - The Ultimate Gaming Experience</title>
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Local Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome (Local) -->
+  <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./assets/styles.css">
+
+  <!-- Preload Hero Image (Local) -->
+  <link rel="preload" as="image" href="./assets/images/hero.jpg">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'neon-blue': '#00f3ff',
+            'neon-purple': '#b967ff',
+            'dark-bg': '#0a0a16',
+            'card-bg': '#13132b',
+          },
+          fontFamily: {
+            'orbitron': ['Orbitron', 'sans-serif'],
+            'inter': ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'glow': 'glow 2s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            glow: {
+              'from': { boxShadow: '0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 15px #00f3ff' },
+              'to': { boxShadow: '0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-inter bg-dark-bg text-white">
+
+  <!-- Navigation -->
+  <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
+
+      <div class="hidden md:flex space-x-8">
+        <a href="./Home.html" class="nav-link">Home</a>
+        <a href="./Features.html" class="nav-link">Features</a>
+        <a href="./Games.html" class="nav-link">Games</a>
+        <a href="./Teams.html" class="nav-link">Teams</a>
+        <a href="./Tournaments.html" class="nav-link">Tournaments</a>
+        <a href="./Contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div class="flex items-center space-x-4">
+            <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg text-text-light hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">
+              Login
+            </a>
+
+          <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">
+            Sign Up
+          </a>
+
+        <button aria-label="Open navigation menu" class="md:hidden text-xl mobile-menu-button">
+          <i class="fas fa-bars"><span class="sr-only">Toggle Mobile Menu</span></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu hidden fixed inset-0 bg-dark-bg z-40 flex flex-col items-center justify-center space-y-6 text-lg">
+    <button aria-label="Close navigation menu" class="mobile-menu-close absolute top-6 right-6 text-3xl">
+            <i class="fas fa-times"><span class="sr-only">close</span>
+    </button>
+
+    <a href="./Home.html" class="nav-link">Home</a>
+    <a href="./Features.html" class="nav-link">Features</a>
+    <a href="./Games.html" class="nav-link">Games</a>
+    <a href="./Teams.html" class="nav-link">Teams</a>
+    <a href="./Tournaments.html" class="nav-link">Tournaments</a>
+    <a href="./Contact.html" class="nav-link">Contact</a>
+
+    <div class="mt-8 flex flex-col space-y-4">
+   
+        <a href="./SignIn.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">
+          Login
+        </a>
+        
+        <a href="./SignUp.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">
+          Sign Up
+        </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-28 pb-16 md:pt-32 md:pb-24 relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-full opacity-20">
+      <div class="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-neon-blue blur-3xl animate-pulse"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-80 h-80 rounded-full bg-neon-purple blur-3xl animate-pulse-slow"></div>
+    </div>
+
+    <div class="container mx-auto px-6 relative z-10 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 mb-10 md:mb-0">
+        <h1 class="text-4xl md:text-6xl font-orbitron font-bold mb-6 leading-tight text-text-light">
+            THE FUTURE OF <span class="gradient-text">ESPORTS</span> IS HERE
+        </h1>
+
+        <p class="text-xl mb-8 text-gray-300 max-w-lg">
+          Join the ultimate gaming platform where players, teams, and fans connect. Compete in tournaments, follow your favorite teams, and experience gaming like never before.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <button aria-label="Get Started" class="px-8 py-3 rounded-lg btn-primary text-dark-bg font-bold text-lg">Get Started</button>
+          <button aria-label="Watch Trailer" class="px-8 py-3 rounded-lg border-2 border-neon-blue text-neon-blue font-bold text-lg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Watch Trailer</button>
+        </div>
+      </div>
+
+      <div class="md:w-1/2 flex justify-center">
+        <div class="relative w-full max-w-lg">
+          <div class="absolute -top-10 -left-10 w-64 h-64 bg-neon-purple rounded-full blur-xl opacity-70 animate-float"></div>
+          <div class="absolute -bottom-10 -right-10 w-72 h-72 bg-neon-blue rounded-full blur-xl opacity-70 animate-float" style="animation-delay: 2s;"></div>
+          <img loading="eager" src="./assets/images/hero.jpg" alt="Esports Gaming" class="relative z-10 rounded-xl shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-16 bg-card-bg/30">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="p-6">
+          <div class="stats-number mb-2">500K+</div>
+          <p class="text-gray-300">Active Players</p>
+        </div>
+        <div class="p-6">
+          <div class="stats-number mb-2">$2M+</div>
+          <p class="text-gray-300">Prize Money</p>
+        </div>
+        <div class="p-6">
+          <div class="stats-number mb-2">50+</div>
+          <p class="text-gray-300">Tournaments Monthly</p>
+        </div>
+        <div class="p-6">
+          <div class="stats-number mb-2">120+</div>
+          <p class="text-gray-300">Countries</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-16 relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-full opacity-20">
+      <div class="absolute top-1/3 left-1/4 w-96 h-96 rounded-full bg-neon-purple blur-3xl animate-pulse"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-80 h-80 rounded-full bg-neon-blue blur-3xl animate-pulse-slow"></div>
+    </div>
+    <div class="container mx-auto px-6 text-center relative z-10">
+      <h2 class="text-3xl md:text-4xl font-orbitron font-bold mb-6">READY TO COMPETE?</h2>
+      <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">Join thousands of players and teams competing in the world's fastest growing esports platform.</p>
+      <button aria-label="Create your account" class="px-8 py-3 rounded-lg btn-primary text-dark-bg font-bold text-lg animate-glow">Create Your Account Now</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 bg-card-bg border-t border-gray-800">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0 text-center md:text-left">
+          <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
+          <p class="text-gray-200 mt-2">The future of competitive gaming</p>
+        </div>
+        <div class="flex space-x-6">
+           <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitter"><i class="fab fa-twitter text-xl"><span class="sr-only">twitter</span></i></a>
+                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Discord"><i class="fab fa-discord text-xl"><span class="sr-only">discord</span></i></a>
+                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Instagram"><i class="fab fa-instagram text-xl"><span class="sr-only">Instagram</span></i></a>
+                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="Twitch"><i class="fab fa-twitch text-xl"><span class="sr-only">twitch</span></i></a>
+                    <a href="#" class="hover:text-neon-blue transition-colors duration-300" aria-label="YouTube"><i class="fab fa-youtube text-xl"><span class="sr-only">youtube</span></i></a>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-200">
+        <p>&copy; 2025 Nexus Esports. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/script.js" defer></script>
+
+</body>
+</html>
