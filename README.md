@@ -4,7 +4,7 @@ A modern, responsive multi-page landing site for Nexus Esports, designed to show
 
 ## 🎮 Project Overview
 
-The site highlights Nexus Esports key features, popular games, top teams, and upcoming tournaments. It’s split into **9 connected pages**: Home, Features, Games, Teams, Tournaments, Contact, Sign In, Sign Up, and a general Info section.
+The site highlights Nexus Esports key features, popular games, top teams, and upcoming tournaments. It’s split into **9 connected pages**: index, Features, Games, Teams, Tournaments, Contact, Sign In, Sign Up, and a general Info section.
 
 ## 🚀 Key Work Done
 
@@ -22,7 +22,7 @@ The site highlights Nexus Esports key features, popular games, top teams, and up
 ## 📁 File Structure
 
 NexusEsports-LandingPage/
-├── Home.html
+├── index.html
 ├── Features.html
 ├── Games.html
 ├── Teams.html
